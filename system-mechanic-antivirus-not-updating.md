@@ -7,7 +7,7 @@
 
 <a id="article-7"></a>
 
-## 7. System Mechanic antivirus not updating
+##  System Mechanic antivirus not updating
 
 ### Overview
 
