@@ -7,7 +7,7 @@
 
 <a id="article-4"></a>
 
-## 4. iolo System Mechanic antivirus not working
+##  iolo System Mechanic antivirus not working
 
 ### Overview
 
