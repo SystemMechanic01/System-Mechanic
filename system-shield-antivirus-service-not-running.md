@@ -7,7 +7,7 @@
 
 <a id="article-8"></a>
 
-## 8. System Shield antivirus service not running
+##  System Shield antivirus service not running
 
 ### Overview
 
