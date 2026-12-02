@@ -7,7 +7,7 @@
 
 <a id="article-6"></a>
 
-## 6. iolo antivirus real-time protection disabled
+##  iolo antivirus real-time protection disabled
 
 ### Overview
 
