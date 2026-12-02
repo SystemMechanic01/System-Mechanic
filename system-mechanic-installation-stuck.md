@@ -7,7 +7,7 @@
 
 <a id="article-13"></a>
 
-## 13. System Mechanic installation stuck
+##  System Mechanic installation stuck
 
 ### Overview
 
