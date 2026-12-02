@@ -7,7 +7,7 @@
 
 <a id="article-14"></a>
 
-## 14. iolo System Mechanic installer not opening
+##  iolo System Mechanic installer not opening
 
 ### Overview
 
