@@ -7,7 +7,7 @@
 
 <a id="article-9"></a>
 
-## 9. iolo System Mechanic virus protection not working
+##  iolo System Mechanic virus protection not working
 
 ### Overview
 
