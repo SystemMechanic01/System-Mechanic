@@ -7,7 +7,7 @@
 
 <a id="article-5"></a>
 
-## 5. System Mechanic System Shield not turning on
+##  System Mechanic System Shield not turning on
 
 ### Overview
 
