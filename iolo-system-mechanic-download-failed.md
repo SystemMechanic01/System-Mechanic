@@ -7,7 +7,7 @@
 
 <a id="article-12"></a>
 
-## 12. iolo System Mechanic download failed
+##  iolo System Mechanic download failed
 
 ### Overview
 
