@@ -7,7 +7,7 @@
 
 <a id="article-16"></a>
 
-## 16. iolo System Mechanic won't install on Windows 11
+##  iolo System Mechanic won't install on Windows 11
 
 ### Overview
 
