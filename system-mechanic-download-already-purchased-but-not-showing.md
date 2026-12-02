@@ -7,7 +7,7 @@
 
 <a id="article-1"></a>
 
-## 1. System Mechanic download already purchased but not showing
+## System Mechanic download already purchased but not showing
 
 ### Overview
 
