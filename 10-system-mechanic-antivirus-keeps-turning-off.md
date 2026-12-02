@@ -7,7 +7,7 @@
 
 <a id="article-10"></a>
 
-## 10. System Mechanic antivirus keeps turning off
+##  System Mechanic antivirus keeps turning off
 
 ### Overview
 
