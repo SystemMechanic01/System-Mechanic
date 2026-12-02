@@ -7,7 +7,7 @@
 
 <a id="article-11"></a>
 
-## 11. iolo System Mechanic conflicting with Windows Defender
+##  iolo System Mechanic conflicting with Windows Defender
 
 ### Overview
 
