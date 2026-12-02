@@ -7,7 +7,7 @@
 
 <a id="article-15"></a>
 
-## 15. System Mechanic download not starting
+## System Mechanic download not starting
 
 ### Overview
 
