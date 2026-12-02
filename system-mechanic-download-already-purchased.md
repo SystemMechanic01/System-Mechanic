@@ -7,7 +7,7 @@
 
 <a id="article-2"></a>
 
-## 2. system mechanic download already purchased
+##  system mechanic download already purchased
 
 ### Overview
 
