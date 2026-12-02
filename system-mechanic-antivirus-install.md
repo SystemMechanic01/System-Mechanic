@@ -7,7 +7,7 @@
 
 <a id="article-3"></a>
 
-## 3. System Mechanic Antivirus install
+##  System Mechanic Antivirus install
 
 ### Overview
 
